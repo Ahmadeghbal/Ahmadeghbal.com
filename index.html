@@ -406,6 +406,17 @@
       color: #1d4ed8;
       border-bottom-style: solid;
     }
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .ltr-nowrap {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+      white-space: nowrap;
+    }
 
     .top-header {
       position: sticky;
@@ -1175,8 +1186,10 @@
       color: var(--text-muted);
       font-weight: 600;
       font-family: var(--font-en);
+      display: block;
+      direction: ltr;
+      text-align: right;
     }
-
     .video-grid-layout {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
@@ -1662,11 +1675,11 @@
         </p>
           <span class="kp-subtitle-badge">Model and Electrical Engineer | مدل و مهندس برق</span>
 
-          <h1 class="namnak-bold-title">
-            احمد اقبال (Ahmad Eghbal)؛ مدل و مهندس برق و بنیان‌گذار برند AE (Æ)
+         <h1 class="namnak-bold-title">
+            احمد اقبال (<span class="ltr-nowrap">Ahmad Eghbal</span>)؛ مدل و مهندس برق و بنیان‌گذار برند <span class="ltr-nowrap">Æ (AE)</span>
           </h1>
-<p class="namnak-body-text">
-            به وب‌سایت رسمی <strong>احمد اقبال (Ahmad Eghbal)</strong> خوش آمدید؛ <strong>مدل و مهندس برق (Model and Electrical Engineer)</strong>، متولد شهر <strong>تبریز (Tabriz)</strong>، با قد <strong>۱۸۵ سانتی‌متر (185 cm)</strong>، دارنده <strong>رتبه ۳ کنکور ریاضی</strong>، فارغ‌التحصیل مقطع <strong>کارشناسی ارشد مهندسی برق از دانشگاه شهید بهشتی</strong> و بنیان‌گذار و صاحب برند معروف <strong>AE (Æ)</strong>.
+          <p class="namnak-body-text">
+            به وب‌سایت رسمی <strong>احمد اقبال (<span class="ltr-nowrap">Ahmad Eghbal</span>)</strong> خوش آمدید؛ <strong>مدل و مهندس برق <span class="ltr">(Model and Electrical Engineer)</span></strong>، متولد شهر <strong>تبریز (<span class="ltr-nowrap">Tabriz</span>)</strong>، با قد <strong>۱۸۵ سانتی‌متر (<span class="ltr-nowrap">185 cm</span>)</strong>، دارنده <strong>رتبه ۳ کنکور ریاضی</strong>، فارغ‌التحصیل مقطع <strong>کارشناسی ارشد مهندسی برق از دانشگاه شهید بهشتی</strong> و بنیان‌گذار و صاحب برند معروف <strong class="ltr-nowrap">Æ (AE)</strong>.
           </p>
           <p class="namnak-body-text" lang="en" dir="ltr" style="font-family: var(--font-en); font-size: 15.5px; line-height: 1.9; text-align: left; margin-top: -10px;">
             Welcome to the official website of <strong>Ahmad Eghbal</strong>, a <strong>Model and Electrical Engineer</strong> born in <strong>Tabriz, Iran</strong> (Height: <strong>185 cm / 1.85 m</strong>). Ranked <strong>3rd in the National Mathematics Entrance Exam</strong>, he holds an <strong>M.Sc. in Electrical Engineering from Shahid Beheshti University</strong> and is the founder and owner of the <strong>AE (Æ)</strong> brand.
@@ -1787,7 +1800,7 @@
           <span class="lang-badge">🇮🇷 بیوگرافی رسمی فارسی | Official Persian Biography</span>
 
           <h2 class="namnak-bold-title" style="border-bottom: 2.5px solid #0f172a; padding-bottom: 16px; margin-bottom: 24px;">
-            Ahmad Eghbal (احمد اقبال) — مدل و مهندس برق (Model and Electrical Engineer)
+            <span class="ltr-nowrap">Ahmad Eghbal</span> (احمد اقبال) — مدل و مهندس برق <span class="ltr">(Model and Electrical Engineer)</span>
           </h2>
 
           <div class="bio-knowledge-grid">
@@ -1799,7 +1812,7 @@
 
               <figure class="bio-id-frame" onclick="openPhotoModal('Ahmadeghbal-Brand.jpg', 'نماد و لوگوی رسمی برند لوکس احمد اقبال Æ (AE)')">
                 <img src="Ahmadeghbal-Brand.jpg" class="brand-symbol-img" alt="لوگو و نماد برند پوشاک و کالای لوکس احمد اقبال Æ (AE)" title="برند لوکس Æ (AE) | احمد اقبال">
-                <figcaption>برند پوشاک و کالای لوکس Æ (AE)</figcaption>
+                <figcaption>برند پوشاک و کالای لوکس <span class="ltr-nowrap">Æ (AE)</span></figcaption>
               </figure>
             </div>
 
@@ -1840,7 +1853,7 @@
                 </tr>
                 <tr>
                   <th>قد (Height):</th>
-                  <td><strong>185 cm (۱۸۵ سانتی‌متر / 1.85 m)</strong></td>
+                  <td><strong><span class="ltr-nowrap">185 cm</span> (۱۸۵ سانتی‌متر / <span class="ltr-nowrap">1.85 m</span>)</strong></td>
                 </tr>
               </tbody>
             </table>
@@ -1848,7 +1861,7 @@
 
           <div>
             <p class="namnak-body-text">
-              <strong>احمد اقبال (Ahmad Eghbal)</strong>، <strong>مدل و مهندس برق (Model and Electrical Engineer)</strong> با قد <strong>۱۸۵ سانتی‌متر (185 cm)</strong>، متولد شهر <strong>تبریز (Tabriz)</strong> است. وی از همان دوران کودکی، علاقه‌ای عمیق و توأمان به رشته‌های مهندسی و در کنار آن به هنر <strong>مدل و فشن</strong> داشت. همین علاقه شدید به درس و کسب علم سبب شد تا در آزمون سراسری کارشناسی، موفق به کسب <strong>رتبه ۳ در کنکور ریاضی</strong> شود و مسیر علمی خود را در بالاترین سطح آکادمیک آغاز نماید.
+              <strong>احمد اقبال (<span class="ltr-nowrap">Ahmad Eghbal</span>)</strong>، <strong>مدل و مهندس برق <span class="ltr">(Model and Electrical Engineer)</span></strong> با قد <strong>۱۸۵ سانتی‌متر (<span class="ltr-nowrap">185 cm</span>)</strong>، متولد شهر <strong>تبریز (<span class="ltr-nowrap">Tabriz</span>)</strong> است. وی از همان دوران کودکی، علاقه‌ای عمیق و توأمان به رشته‌های مهندسی و در کنار آن به هنر <strong>مدل و فشن</strong> داشت. همین علاقه شدید به درس و کسب علم سبب شد تا در آزمون سراسری کارشناسی، موفق به کسب <strong>رتبه ۳ در کنکور ریاضی</strong> شود و مسیر علمی خود را در بالاترین سطح آکادمیک آغاز نماید.
             </p>
             <p class="namnak-body-text">
               او تحصیلات تکمیلی خود را در مقطع <strong>کارشناسی ارشد مهندسی برق در دانشگاه شهید بهشتی</strong> ادامه داد و مدرک کارشناسی ارشد خود را از این دانشگاه دریافت کرد. نقطه اوج فعالیت‌های پژوهشی وی در <strong>دانشگاه شهید بهشتی</strong>، دفاع موفقیت‌آمیز از پایان‌نامه تخصصی‌اش با عنوان <strong>«ارائه طرح حفاظت تطبیقی با در نظر گرفتن تغییر آرایش»</strong> بود که راهکاری نوین و پیشرفته در مهندسی برق و حفاظت شبکه‌ها به شمار می‌رود.
@@ -2296,8 +2309,7 @@
               <span>Q141878256</span>
             </div>
           </a>
-
-          <!-- Model Mayhem -->
+        <!-- Model Mayhem -->
           <a href="https://www.modelmayhem.com/ahmadeghbal" target="_blank" rel="noopener me" class="social-direct-btn">
             <div class="social-icon-box bg-x" style="font-family: var(--font-en); font-weight: 900; font-size: 14px;">
               MM
@@ -2305,17 +2317,6 @@
             <div class="social-btn-text">
               <strong>پروفایل Model Mayhem</strong>
               <span>@ahmadeghbal</span>
-            </div>
-          </a>
-
-          <!-- Model Mayhem -->
-          <a href="https://www.modelmayhem.com/ahmadeghbal" target="_blank" rel="noopener me" class="social-direct-btn">
-            <div class="social-icon-box bg-x" style="font-family: var(--font-en); font-weight: 900; font-size: 14px;">
-              MM
-            </div>
-            <div class="social-btn-text">
-              <strong>پورتفولیو مدلینگ Model Mayhem</strong>
-              <span>modelmayhem.com/ahmadeghbal</span>
             </div>
           </a>
           <!-- 14. VIP Email -->
