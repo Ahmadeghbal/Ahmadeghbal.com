@@ -1302,21 +1302,23 @@
       margin-bottom: 24px;
     }
 
-    .social-direct-grid {
+   .social-direct-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 14px;
     }
 
     .social-direct-btn {
       display: flex;
       align-items: center;
-      gap: 14px;
-      padding: 16px 18px;
+      gap: 12px;
+      padding: 15px 16px;
       border-radius: 16px;
       background: #ffffff;
       border: 1px solid var(--glass-border);
       box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+      min-width: 0;
+      overflow: hidden;
     }
 
     .social-direct-btn:hover {
@@ -1351,20 +1353,33 @@
     .bg-whatsapp { background: linear-gradient(135deg, #128C7E, #25D366); }
     .bg-vipmail { background: linear-gradient(135deg, #0f172a, #334155); }
 
+    .social-btn-text {
+      min-width: 0;
+      flex: 1;
+      overflow: hidden;
+    }
+
     .social-btn-text strong {
       display: block;
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 900;
       color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .social-btn-text span {
       font-family: var(--font-en);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--text-muted);
       direction: ltr;
-      display: inline-block;
+      text-align: right;
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .pro-page-utilities {
@@ -1504,11 +1519,13 @@
       .home-strip-grid {
         grid-template-columns: repeat(4, 1fr);
       }
-      .calendar-layout {
+     .calendar-layout {
         grid-template-columns: 1fr;
       }
+      .social-direct-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
-
     @media (max-width: 640px) {
       .main-viewport {
         padding: 18px 14px 44px;
@@ -1527,9 +1544,19 @@
       .home-strip-grid {
         grid-template-columns: repeat(2, 1fr);
       }
-      .dropdown-menu-panel {
+     .dropdown-menu-panel {
         width: calc(100vw - 28px);
         right: -4px;
+      }
+      .connect-banner-card {
+        padding: 22px 16px;
+      }
+      .social-direct-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .social-direct-btn {
+        padding: 13px 15px;
       }
     }
   </style>
@@ -2243,13 +2270,14 @@
             </div>
           </a>
 <!-- IMDb -->
+         <!-- IMDb -->
           <a href="https://www.imdb.com/name/nm19115489/" target="_blank" rel="noopener me" class="social-direct-btn">
             <div class="social-icon-box" style="background: linear-gradient(135deg, #f5c518, #d4a017); color: #0f172a; font-family: var(--font-en); font-weight: 900; font-size: 13px;">
               IMDb
             </div>
             <div class="social-btn-text">
               <strong>پروفایل رسمی IMDb</strong>
-              <span>imdb.com/name/nm19115489</span>
+              <span>nm19115489</span>
             </div>
           </a>
 
@@ -2260,7 +2288,18 @@
             </div>
             <div class="social-btn-text">
               <strong>شناسه رسمی ویکی‌دیتا</strong>
-              <span>wikidata.org/wiki/Q141878256</span>
+              <span>Q141878256</span>
+            </div>
+          </a>
+
+          <!-- Model Mayhem -->
+          <a href="https://www.modelmayhem.com/ahmadeghbal" target="_blank" rel="noopener me" class="social-direct-btn">
+            <div class="social-icon-box bg-x" style="font-family: var(--font-en); font-weight: 900; font-size: 14px;">
+              MM
+            </div>
+            <div class="social-btn-text">
+              <strong>پروفایل Model Mayhem</strong>
+              <span>@ahmadeghbal</span>
             </div>
           </a>
 
