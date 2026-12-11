@@ -795,21 +795,25 @@
       transform: scale(1.04);
     }
 
-    .hero-photo-caption {
-      margin-top: 12px;
+.hero-photo-caption {
+      margin-top: 14px;
       display: flex;
+      flex-direction: column-reverse;
       align-items: center;
-      justify-content: space-between;
-      padding: 6px 8px 2px;
+      justify-content: center;
+      gap: 8px;
+      padding: 4px 2px 2px;
       direction: ltr;
-      font-family: var(--font-en);
+      text-align: center;
+      font-family: var(--font-en), var(--font-fa);
     }
 
     .hero-photo-caption strong {
-      font-size: 15px;
+      font-size: clamp(12.5px, 3.5vw, 15px);
       font-weight: 800;
       color: var(--text-primary);
-      letter-spacing: 0.5px;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
     }
 
     .hero-photo-caption span {
@@ -817,8 +821,9 @@
       font-weight: 700;
       color: var(--accent-blue);
       background: rgba(37, 99, 235, 0.08);
-      padding: 3px 10px;
+      padding: 4px 12px;
       border-radius: 999px;
+      white-space: nowrap;
     }
 
     .quick-pages-grid {
